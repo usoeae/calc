@@ -1,0 +1,8 @@
+{
+  "name": "Suncheon Cafe Tourism Simulator",
+  "description": "순천시의 37개 법정읍면동 카페를 지도에서 직관적으로 탐색하고 나만의 코스를 계획하여 이동 거리, 시간, 예산을 시뮬레이션하며 제미나이 AI가 추천 코스를 맞춤 총평하는 가이드 시뮬레이터입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
